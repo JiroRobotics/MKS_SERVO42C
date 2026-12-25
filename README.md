@@ -6,7 +6,7 @@ driver **V1.1**, implementing the serial protocol in the
 
 The library combines AccelStepper STEP/DIR motion with a cooperative, periodic
 UART angle reconstruction worker. Angle estimates with an accuracy of about 0.3 degrees are possible at a frequency of 500 Hz. 
-It also exposes typed wrappers for the driver's UART settings, diagnostics and motion commands.
+The library also exposes typed wrappers for the driver's UART settings, diagnostics and motion commands.
 
 **Status:** 0.2.0, experimental. All four v0.1.1 examples work on a Teensy 4.1 with the V1.1 driver.
 
