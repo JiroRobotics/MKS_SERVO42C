@@ -5,8 +5,8 @@ driver **V1.1**, implementing the serial protocol in the
 [V1.1.2 user manual](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/User%20Manual/MKS%20SERVO42C%20User%20Manual%20V1.1.2.pdf).
 
 The library combines AccelStepper STEP/DIR motion with a cooperative, periodic
-UART angle reconstruction worker. It also exposes typed wrappers for the
-driver's UART settings, diagnostics and motion commands.
+UART angle reconstruction worker. Accurate angle estimates are possible at a frequency of 500 Hz. 
+It also exposes typed wrappers for the driver's UART settings, diagnostics and motion commands.
 
 **Status:** 0.2.0, experimental. All four v0.1.1 examples work on a Teensy 4.1 with the V1.1 driver.
 
