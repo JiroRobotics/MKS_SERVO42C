@@ -440,3 +440,5 @@ next command, as illustrated in the included UARTControl example.
 This is not affiliated with or endorsed by Makerbase. The library is original
 implementation code under the MIT license; AccelStepper remains a separate
 dependency under its own license.
+
+This library was largely auto-generated using ChatGPT 6.2 and tested on a Teensy 4.1.
